@@ -356,3 +356,85 @@ background-image: url(../assets/car\ interior.jpeg);
       font-weight: bolder;
      }
    
+     footer{
+      padding: 5%;
+      padding-top: 2%;
+      padding-bottom: 2%;
+      background-image: url("../assets/Dark-Pattern-HD-Wallpaper-18019.jpg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+     }
+     .footer-container{
+      color: #e6e6e6;
+     }
+
+     .footer-heading{
+      color: white;
+      font-size: 35px;
+     }
+.container-2{
+   display: flex;
+      gap: 10px;
+      border-top: #e6e6e6ae solid 1px;
+      margin-top: 10px;
+      padding-top: 3%;
+      padding-bottom: 7%;
+      border-bottom: #e6e6e6ae solid 1px  ;
+}
+     .left-items{
+      max-width: 23%;
+      display: grid;
+      gap: 10%;
+     }
+
+     .icons > i{
+       font-size: 35px;
+     }
+
+     .right-items{
+      display: flex;
+      justify-content: space-between;
+      width: 70%;
+      padding-left: 20%;
+      padding-top: 20px;
+      align-items: start;
+     }
+
+     .sub-footer-heading{
+      font-weight: bolder;
+      margin-bottom: 10px;
+      font-size: 22px;
+     }
+     .unorder-list{
+list-style: none;
+display: grid;
+gap: 8px;
+     }
+    .unorder-list > li{
+font-size: 20px;
+cursor: pointer;
+
+     }
+     .unorder-list > li:hover{
+      text-decoration: underline;
+      
+     }  
+
+     .footer-ending-container{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+     }
+
+     .footer-links{
+      display: flex;
+      gap: 20px;
+     }
+     .footer-links > a {
+      text-decoration: none;
+      color: #e6e6e6;
+     }
+     .footer-links > a:hover{
+      text-decoration: underline;
+     }
